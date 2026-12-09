@@ -1,16 +1,26 @@
 # HAIDER PLEX ULTIMATE
 
-Netflix-inspired personal media-library web app starter.
+A responsive, installable personal media-library web app for videos you own or are authorized to access.
 
-## Features
+## Included in this build
 - Add local video files from your device.
-- Store media records and video blobs in IndexedDB.
-- Search and filter the library.
-- Play videos in an in-app player.
-- Responsive desktop and mobile interface.
+- Store video blobs and library records in IndexedDB.
+- Movies and series/episode labels, including season and episode numbers.
+- Edit title, year, genre, description and personal rating.
+- Search titles, genres and descriptions.
+- Filter by media type, watched status and favorites.
+- My List / favorites.
+- Continue watching and resume playback from saved progress.
+- Mark items watched or unwatched.
+- In-browser video playback.
+- Load external subtitle files (WebVTT is the most compatible format).
+- Export library metadata as JSON (video files are not included).
+- Responsive layout and offline app-shell caching through a service worker.
 
 ## Deploy
-This is a static website. Enable GitHub Pages from **Settings → Pages → Deploy from a branch → main → /(root)**.
+Enable GitHub Pages: **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-## Important limitations
-This first build is a local-device library. It does not yet include a home media server, remote streaming, cloud storage, user accounts, automatic movie metadata, or native IPA/APK packages. Those require additional backend and platform-specific work. A fully free cloud service cannot promise unlimited video storage or bandwidth; a home server is the practical no-subscription route.
+## Current limitations
+This is still a browser-local application. Video files are stored in the browser's IndexedDB on the device that imported them. Clearing browser site data can delete that local library. Exporting JSON backs up metadata only, not the video files.
+
+Not included yet: server-side accounts, multi-device sync, remote streaming, hardware transcoding, automatic movie/TV metadata and artwork matching, cloud storage, DLNA/Chromecast/AirPlay integrations, native iOS IPA or Android APK builds. Those need a real backend/home media server and platform-specific clients. GitHub Pages is static hosting, not a media server. A no-subscription remote setup is most realistic with a home server you control; cloud bandwidth and storage are rarely unlimited and free.
